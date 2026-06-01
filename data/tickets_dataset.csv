@@ -1,0 +1,1501 @@
+text,priority
+El formulario de usuario guarda pero deja la ventana abierta,media
+El modulo de archivos elimino anexos requeridos por auditoria,alta
+El menu lateral necesita nombres mas cortos,baja
+Corregir texto cortado en vista movil de pagos,baja
+El calculo de deuda muestra montos incorrectos a todos,alta
+El correo de pago rechazado llega tarde al cliente,media
+La plantilla de correo tiene saludo repetido,baja
+El inventario central resta unidades dos veces por venta,alta
+El reporte diario necesita reintento para exportar Excel,media
+El sistema expulsa a todos al entrar al panel,alta
+La consola de administracion no carga despues del parche,alta
+La tabla de pagos perdio referencias de clientes,alta
+Poner el logo de la marca en correos de soporte,baja
+Agregar icono pequeño a la opcion inventario,baja
+Las respuestas automaticas llegan con saludo anterior,media
+Ajustar tamaño del logo en la boleta,baja
+El margen de la tarjeta de alumno se ve reducido,baja
+Ajustar el tamaño del titulo en reportes impresos,baja
+Se duplico la cartera de deuda en todas las cuentas,alta
+Ajustar margen derecho de la tabla de productos,baja
+El servidor de reportes dejo sin memoria a la aplicacion,alta
+La notificacion de pago llega al administrador mucho despues,media
+Produccion muestra error al abrir cualquier modulo critico,alta
+Corregir una letra cambiada en usuario invitado,baja
+Se perdió información importante después de actualizar el sistema,alta
+El sistema permite editar usuario pero tarda en habilitar guardar,media
+El sistema rechazo ventas validas durante toda la mañana,alta
+La integracion de pagos marca cancelado lo que ya fue cobrado,alta
+Cambiar el fondo del dashboard a un color mas suave,baja
+La palabra confirmacion sale sin acento en un correo,baja
+El logo de la intranet se ve estirado,baja
+El sitio de comercio muestra pantalla blanca al pagar pedidos,alta
+El tooltip del icono de pagos tiene una falta leve,baja
+El estado sin stock deberia decir agotado,baja
+La tabla de productos no ordena correctamente,media
+Quitar una palabra repetida en correo de soporte,baja
+El sistema no permite anular una venta mal cobrada en ninguna caja,alta
+Reducir altura de la fila en tabla de usuarios,baja
+Quitar sombra fuerte del cuadro de confirmacion,baja
+El envio de fotos desde tablets se queda procesando un rato,media
+No abre la ficha de matricula y hay fila de padres,alta
+El catalogo publico desaparecio durante la campaña de ventas,alta
+Cambiar fuente del encabezado de tienda virtual,baja
+Ajustar el margen izquierdo del formulario de usuarios,baja
+El icono de archivo adjunto no se entiende bien,baja
+Algunas ventas quedan sincronizadas al cerrar y abrir de nuevo,media
+Hay un error chiquito en la ortografia del footer,baja
+El catalogo de tienda tarda al cambiar de categoria,media
+La pagina de usuarios muestra spinner aunque ya cargo datos,media
+El modulo de caja tarda al imprimir copia de boleta,media
+Cambiar foto de bienvenida para campaña escolar,baja
+El sistema de admision pierde documentos al enviar ficha,alta
+No se puede registrar recepcion de mercaderia en ninguna bodega,alta
+El logo en ticket impreso aparece pequeño,baja
+La pagina de perfil demora al cambiar la foto,media
+Los padres no pueden completar la matrícula en línea,alta
+Algunos documentos se descargan con extension generica,media
+El dashboard de soporte queda con datos de hace minutos,media
+El correo de soporte conserva logo anterior en algunos envios,media
+El carrito compartido muestra productos de clientes distintos,alta
+La importacion de productos queda lenta con fotos grandes,media
+La cola de despacho no asigna pedidos y almacen no trabaja,alta
+Corregir el nombre visible de un archivo de ejemplo,baja
+Algunos usuarios reportan lentitud en el login,media
+Cambiar el placeholder del buscador de productos,baja
+No se pueden emitir comprobantes y hay atención detenida,alta
+El boton de ayuda deberia verse menos grande,baja
+La frase de error en formulario suena brusca,baja
+Ajustar posicion del sello en certificado,baja
+Pedidos mayoristas no se crean y el almacen esta parado,alta
+Agregar descripcion corta a la opcion importar,baja
+La exportacion de clientes queda varios minutos en cola,media
+Algunos operadores ven el dashboard sin dos indicadores,media
+Cambiar diseño de tarjeta para anuncios secundarios,baja
+El portal de pagos no muestra respuesta y retiene transacciones,alta
+El historial de movimientos tarda en aparecer,media
+Quiero actualizar el nombre de una categoría visual,baja
+La tienda conserva precios anteriores hasta recargar,media
+Ajustar el texto del saludo para docentes nuevos,baja
+El menu de administracion tarda en aparecer en pantallas chicas,media
+El borde de la foto de producto se ve grueso,baja
+Cambiar la etiqueta de filtros por buscar y ordenar,baja
+El portal escolar demora al abrir certificados historicos,media
+No se puede completar ninguna transacción,alta
+Poner borde mas fino en tarjetas de producto,baja
+Cambiar el color de las tarjetas de alumnos,baja
+El motor de busqueda muestra datos sensibles entre clientes,alta
+La intranet tarda al cargar materiales de cursos pasados,media
+La pasarela cobra dos veces y no genera orden,alta
+El modulo de matriculas muestra cupos infinitos para todos,alta
+Todos los reportes de facturacion salen con importes alterados,alta
+El sistema queda lento hasta paralizar todas las cajas,alta
+La vista de pedidos se actualiza por bloques,media
+Quiero cambiar el color de una etiqueta,baja
+La carga de fotos falla en una de cada varias pruebas,media
+Hay una mayuscula sobrante en atencion,baja
+El servicio de correo interno dejo de enviar credenciales iniciales,alta
+Algunos correos de campaña salen en orden distinto,media
+La pagina de productos se demora en celulares antiguos,media
+La tienda no actualiza banners hasta cerrar la sesion,media
+El sistema no permite registrar nuevos alumnos,alta
+El encabezado de archivos debe decir documentos,baja
+El inicio de sesion con SSO quedo inoperativo en la empresa,alta
+Clientes reciben confirmacion sin que exista pedido,alta
+Cambiar icono de archivo PDF,baja
+El menu lateral muestra opciones con nombres largos,baja
+Padres no pueden pagar matricula y la campaña esta detenida,alta
+La pantalla de login muestra error de certificado a todos,alta
+Los correos de seguimiento salen con retraso para pocos clientes,media
+El icono de usuario activo parece desactualizado,baja
+El logo en el PDF de factura se ve muy abajo,baja
+Cambiar nombre del tab clientes frecuentes,baja
+Cambiar el logo secundario en constancias escolares,baja
+El sistema demora al previsualizar imagenes pesadas,media
+La tabla de reportes pierde filtros al volver atras,media
+Quiero cambiar el orden de algunos elementos visuales,baja
+El correo de alta de usuario llega con formato roto,media
+La web de pedidos se queda en confirmacion infinita,alta
+Algunos reportes salen completos pero tardan mas de diez minutos,media
+La base escolar rechaza inscripciones nuevas y secretaria esta paralizada,alta
+El aviso de pago exitoso necesita tono menos frio,baja
+El sistema permite guardar productos pero no actualiza la vista,media
+Quitar punto doble en correo de factura,baja
+El panel de matriculas no refresca despues de aprobar pago,media
+Las boletas electronicas se generan con RUC incorrecto,alta
+El encabezado del catalogo necesita un espaciado mas uniforme,baja
+La intranet escolar no deja tomar asistencia en ninguna aula,alta
+Los archivos Excel se importan bien pero sin barra de avance,media
+El servicio central de archivos queda sin respuesta,alta
+El proceso de conciliacion dejo saldos duplicados,alta
+La previsualizacion de factura tarda al usar datos de prueba,media
+El sistema muestra mensaje de error pero la accion se completa,media
+La base de datos principal quedo inaccesible para produccion,alta
+La vista previa de imagenes pesa mucho y demora,media
+El correo de comprobante llega sin asunto ocasionalmente,media
+El listado de alumnos tarda en mostrarse,media
+El modulo de usuarios demora al guardar roles nuevos,media
+La tienda permite comprar pero el carrito recalcula lento,media
+Todos los productos aparecen sin precio en produccion,alta
+Algunas notificaciones push llegan al celular con atraso,media
+El proceso de cierre borro movimientos de inventario,alta
+El panel de cobranza queda pesado al filtrar por deuda,media
+El historial de usuarios tarda al filtrar por fecha,media
+La sincronizacion borro clientes activos de varias sedes,alta
+El texto del estado en revision se ve largo,baja
+El menu academico necesita nombres mas claros,baja
+El sistema web rechaza todos los archivos de identidad,alta
+La API de pedidos responde datos vacios a la tienda,alta
+Quiero cambiar el color de los enlaces,baja
+El despacho no ve pedidos pagados y las entregas se detuvieron,alta
+Usuarios invitados reciben notificaciones varias horas despues,media
+La app movil no abre para ningun vendedor en campo,alta
+La pantalla de inventario no abre y bodega detuvo recepciones,alta
+La cola de pagos quedo trabada con operaciones pendientes,alta
+El servicio de archivos entrega enlaces expirados a todos,alta
+El reporte de caja demora al incluir notas de credito,media
+El cierre diario no corre y bloquea la apertura del dia,alta
+El sistema de usuarios acepta cualquier clave y expone cuentas,alta
+Cambiar el texto del placeholder buscar ticket,baja
+Cambiar el icono del panel de matriculas,baja
+El servidor principal no responde desde hace una hora,alta
+Quitar un punto final del aviso de login,baja
+Hay una tilde faltante en un mensaje,baja
+La tabla de usuarios vuelve a la primera pagina al editar,media
+Algunos adjuntos de ticket no previsualizan en Edge,media
+Los archivos de matricula se guardan vacios para todos,alta
+La app escolar no inicia para docentes durante evaluaciones,alta
+El dashboard comercial muestra totales parciales por un rato,media
+La cola de correos fallo y no salen claves temporales,alta
+El modulo de matricula genera codigos repetidos,alta
+El panel de pedidos no avisa enseguida cuando hay pago,media
+El listado de productos se vuelve lento con filtros combinados,media
+Se eliminaron permisos de caja en todas las cuentas,alta
+El buscador de alumnos no reconoce abreviaturas comunes,media
+El portal de clientes demora al cambiar de idioma,media
+La pantalla de permisos carga incompleta en navegadores viejos,media
+Prefiero que las etiquetas de prioridad usen otros colores,baja
+No se puede abrir ningun expediente de cliente,alta
+El motor de tareas detuvo todos los envios programados,alta
+La sincronizacion dejo productos mezclados entre tiendas,alta
+El stock por almacenes se actualiza en diferido,media
+El reporte de ventas abre lento cuando incluye imagenes,media
+Ajustar el margen superior del panel de pagos,baja
+Corregir minuscula en el nombre del dashboard,baja
+Quiero cambiar el color de un borde,baja
+El catalogo online muestra todos los productos como disponibles sin stock,alta
+La migracion duplico alumnos y bloqueo el periodo escolar,alta
+La plataforma administrativa no carga menus para ningun perfil,alta
+El calendario de pagos demora al mover entre meses,media
+Reclamos masivos por pedidos cobrados sin registrarse,alta
+Cambiar el fondo de la tarjeta de usuario,baja
+El listado de roles tarda cuando se filtra por permisos especiales,media
+Las notificaciones internas llegan desordenadas a pocos usuarios,media
+La base demora en consultas de producto con muchas variantes,media
+El tablero de soporte no marca prioridad hasta refrescar,media
+La recuperacion de contraseña no funciona para toda la empresa,alta
+El texto de producto agotado podria ser mas amable,baja
+El motor de reportes cae al abrir cualquier informe obligatorio,alta
+Cambiar la etiqueta de ventas del mes por ventas actuales,baja
+El sistema reinicia al registrar cualquier reclamo,alta
+Los pagos por transferencia se concilian con retraso,media
+El mensaje de error de color se ve muy fuerte,baja
+La actualizacion de roles dejo sin acceso al equipo completo,alta
+La pagina de inventario tarda cuando se exportan movimientos,media
+La tabla de clientes necesita encabezados resumidos,baja
+Ajustar el tamaño del icono de inventario,baja
+El backup restaurado elimino pedidos confirmados del fin de semana,alta
+Algunos roles nuevos requieren refrescar para verse activos,media
+Hacer mas corto el aviso de contraseña,baja
+El sistema permite guardar pero demora varios segundos,media
+El encabezado de la tienda necesita mas separacion,baja
+El texto de existencias bajas debe ser mas corto,baja
+El panel de reportes parpadea al cambiar de grafico,media
+El boton descargar debe tener texto mas corto,baja
+El historial de soporte tarda al consultar conversaciones largas,media
+La vista de facturas demora al abrir meses antiguos,media
+Agregar un icono decorativo en atencion al cliente,baja
+Login bloqueado para usuarios internos y externos,alta
+Los tickets de emergencia no se crean y soporte queda ciego,alta
+El nombre del menu cobranza deberia ser pagos,baja
+La busqueda de tickets tarda con palabras muy cortas,media
+Se mezclaron imagenes privadas entre cuentas de usuarios,alta
+El portal de proveedores muestra precios confidenciales,alta
+Algunas sesiones quedan abiertas mas tiempo del configurado,media
+Algunos tickets muestran fecha con zona horaria incorrecta,media
+Corregir una falta leve en instrucciones de archivo,baja
+El campo codigo de producto tiene texto guia confuso,baja
+La validación del formulario no aparece de inmediato,media
+La base de alumnos quedo inaccesible tras importar becas,alta
+La base de auditoria responde despacio en consultas largas,media
+Corregir contrasena escrita sin ene en ayuda,baja
+Cambiar icono de carpeta en archivos escolares,baja
+La conciliacion de inventario queda pendiente unos minutos,media
+El backup fallo y faltan registros de ventas recientes,alta
+Los reportes programados llegan mas tarde los lunes,media
+El archivo exportado conserva nombre temporal ocasionalmente,media
+El sistema muestra una alerta ocasional al guardar,media
+Corregir el nombre del archivo de ejemplo,baja
+La sincronizacion de bodega elimino movimientos del dia,alta
+El enlace de contacto deberia llamarse soporte,baja
+Usuarios nuevos pueden entrar pero no ven el menu al instante,media
+Cambiar la foto decorativa del panel principal,baja
+El proceso de notas finales borro observaciones,alta
+Cambiar el texto del boton iniciar sesion por ingresar,baja
+El avatar de docente debe usar inicial del apellido,baja
+No aparece ningun pedido nuevo aunque clientes ya pagaron,alta
+Cambiar descripcion del campo comentarios,baja
+El sistema de matriculas asigna codigos duplicados a estudiantes nuevos,alta
+Ajustar el orden visual de accesos de caja,baja
+El selector de fecha necesita otro texto guia,baja
+La subida de foto de producto termina pero avisa tarde,media
+Agregar una nota informativa en pantalla de admision,baja
+El modulo de matriculas tarda al validar cupos,media
+Usar fondo gris claro en recibo digital,baja
+El servicio de autenticacion rechaza credenciales validas,alta
+El nombre de una categoría está mal escrito,baja
+Cambiar el color de hover en productos,baja
+No puedo iniciar sesión y necesito entregar un reporte urgente,alta
+El servicio de sesiones desconecta a toda la organizacion cada minuto,alta
+El correo de reset funciona pero llega con demora,media
+La pagina principal de la tienda devuelve servicio no disponible,alta
+El enlace de ayuda deberia tener otro nombre,baja
+El API de stock responde valores negativos en todo el catalogo,alta
+El sistema manda recordatorios fuera de horario a pocos usuarios,media
+El sistema está caído y afecta la operación diaria,alta
+Algunos comprobantes se generan tras un segundo intento,media
+Cambiar icono de descarga por uno mas reconocible,baja
+La conciliacion bancaria llega completa pero tarde,media
+Error severo al guardar facturas de todos los locales,alta
+Cambiar la foto del equipo en pagina de soporte,baja
+Ajustar la ubicacion del sello en constancia,baja
+El formulario de cliente demora al validar correo,media
+La tienda virtual tarda al validar cupon de bienvenida,media
+El dashboard carga indicadores antes que los titulos,media
+El informe de ventas por canal tarda con muchas sedes,media
+Algunos clientes ven estado enviado antes de actualizar tracking,media
+El lector de pagos dejo de operar en todas las cajas,alta
+El dashboard de atencion muestra etiquetas viejas por momentos,media
+La carga de archivos se pausa y continua sola,media
+Todos los agentes quedaron fuera del sistema de atencion,alta
+La tienda publica productos privados a todos los visitantes,alta
+La lista de productos se desordena despues de aplicar filtro,media
+Urjente cambiar la foto del banner promocional,baja
+La tabla de matriculas tarda con periodos anteriores,media
+El catalogo tarda al cargar muchos productos con imagen,media
+El selector de sede requiere una ayuda breve,baja
+Mover aviso legal al final del correo,baja
+La integracion contable dejo facturas sin numero legal,alta
+Quitar subrayado del enlace de terminos,baja
+La facturacion electronica falla en cada venta,alta
+La base de datos queda en modo solo lectura durante ventas,alta
+El texto de confirmacion de matricula es muy largo,baja
+El modulo de pagos en cuotas genera montos multiplicados,alta
+La carga de reportes baja rendimiento en otras pantallas,media
+El portal de apoderados tarda al consultar pagos historicos,media
+La exportacion obligatoria falla y bloquea cierre mensual,alta
+Hay error general en producción y nadie puede usar el sistema,alta
+El panel administrativo tarda al volver desde reportes,media
+La tienda muestra variantes agotadas hasta sincronizar bodega,media
+Unas notificaciones de soporte llegan al correo con atraso,media
+El pie del comprobante necesita telefono actualizado,baja
+Ajustar alineacion de iconos en acciones rapidas,baja
+Cambiar el color del chip de estado pendiente,baja
+La respuesta del API de productos tarda en la noche,media
+El reporte de alumnos por grado tarda al crear PDF,media
+La vista de documentos tarda en mostrar miniaturas PDF,media
+Ordenar primero los botones de acciones frecuentes,baja
+Corregir acento en codigo de verificacion,baja
+El panel de login tarda solo en la primera carga,media
+Reemplazar banner temporal de inscripciones,baja
+El titulo de reportes queda muy pegado al borde,baja
+Cambiar etiqueta iniciar registro por empezar,baja
+Cambiar el color de fondo del login por uno neutro,baja
+El archivo CSV se importa pero omite avisos de progreso,media
+Solicito cambiar el texto de un botón secundario,baja
+El panel de control no abre para cuentas supervisoras,alta
+El formulario guarda datos pero demora demasiado,media
+Agregar una ayuda corta al campo aula,baja
+Los operadores no pueden atender chats por falla total,alta
+El calendario escolar demora al cargar meses futuros,media
+No se pueden confirmar reservas y la operacion quedo parada,alta
+El sistema no carga y todos los usuarios están afectados,alta
+El panel administrativo carga lento en horas punta,media
+La web institucional muestra error de seguridad para todos,alta
+No se puede consultar historial medico de alumnos autorizados,alta
+Cambiar el texto de confirmacion de baja,baja
+El texto del boton secundario podria ser cancelar,baja
+Cambiar imagen promocional de vuelta a clases,baja
+La palabra matricula sale sin tilde en una ayuda,baja
+La página de productos demora en cargar,media
+La pantalla de matriculas carga con pausas durante la tarde,media
+No se pueden generar matrículas y hay padres esperando atención,alta
+Algunos usuarios pierden el tema oscuro despues de actualizar,media
+El login bloquea por seguridad a todos los usuarios validos,alta
+La tabla de caja no ordena bien por monto total,media
+Usar un tono mas suave en alerta informativa,baja
+El avatar por defecto necesita otro color,baja
+El modulo de perfiles cambia correos sin autorizacion,alta
+Mover el boton exportar debajo de los filtros,baja
+El checkout cobra y luego muestra sesion expirada a todos,alta
+La carga de alumnos por plantilla demora mas en archivos grandes,media
+El formulario critico envia informacion vacia a secretaria,alta
+La tienda calcula descuentos despues de cambiar cantidad,media
+Las notificaciones de tickets cerrados llegan al final del dia,media
+La imagen del recibo ocupa demasiado alto,baja
+El servicio de pedidos dejo paquetes sin ruta de despacho,alta
+Alinear la fecha con el numero de pedido,baja
+El titulo de administradores deberia ser equipo admin,baja
+El mensaje sin resultados se ve demasiado largo,baja
+El sitio de ventas no procesa carritos con promociones activas,alta
+El buscador del helpdesk ignora palabras con acento,media
+Mover el acceso a ayuda debajo del buscador,baja
+Todos los cajeros ven pantalla congelada al iniciar turno,alta
+El encabezado de productos se ve desbalanceado,baja
+El modulo de despacho asigna paquetes a rutas inexistentes,alta
+La base de productos reemplazo nombres por valores nulos,alta
+Hay doble espacio en el subtitulo de productos,baja
+Cambiar nombre visible de gestion interna,baja
+El boton urgente de campaña debe ser verde,baja
+El servidor de correos no envia ninguna clave de acceso,alta
+La base de datos marca corrupcion al consultar ventas,alta
+El proceso de cierre mensual borro facturas recientes,alta
+El servicio de usuarios genera claves iguales para cuentas nuevas,alta
+Un grupo de usuarios no recibe el correo de bienvenida,media
+El sistema repite recordatorio hasta confirmar lectura,media
+La plataforma de ventas no encuentra ningun cliente registrado,alta
+El modulo de archivos perdio autorizaciones de descarga,alta
+La ficha de matricula guarda al alumno en otro periodo escolar,alta
+Deseo cambiar el orden de las secciones del inicio,baja
+El resumen de ventas no incluye la ultima hora al inicio,media
+La base academica no responde al consultar cursos activos,alta
+El sistema tarda en responder al guardar cambios,media
+El mensaje de pago aprobado podria ser mas amable,baja
+La subida de contratos avanza pero la barra vuelve al inicio,media
+El footer del correo necesita el telefono actualizado,baja
+La tienda virtual no responde al agregar articulos al carrito,alta
+El proceso automatico cerro tickets abiertos sin respuesta,alta
+El sistema ordena tickets antiguos antes de los recientes,media
+No se registran abonos y caja no puede cerrar turno,alta
+El módulo de pagos está caído y no se pueden registrar ventas,alta
+Agregar iniciales correctas al avatar anonimo,baja
+Hay un espacio extra entre dos textos,baja
+La pagina de administracion tarda si hay muchos roles,media
+El checkout queda sin respuesta y retiene dinero del cliente,alta
+Algunos alumnos no ven su matricula hasta actualizar,media
+El texto del correo tiene una palabra repetida,baja
+La subida de documentos grandes reinicia la barra visual,media
+Se perdio historial de atencion de varios clientes,alta
+Ajustar el interlineado del historial de pagos,baja
+El sitio completo muestra mantenimiento sin haberlo programado,alta
+Algunos agentes ven mensajes nuevos con varios segundos tarde,media
+El sistema de seguimiento cambio todos los estados a entregado,alta
+El modulo de permisos dejo cuentas sin rol y nadie opera,alta
+Algunos usuarios no reciben notificaciones,media
+La base presenta bloqueo y contabilidad no puede registrar pagos,alta
+Produccion no responde al cargar el modulo de pedidos,alta
+Algunos clientes reciben aviso de entrega con retraso,media
+Quitar borde pesado de tarjetas de soporte,baja
+Los comprobantes PDF salen con datos fiscales de otro cliente,alta
+La tabla de usuarios no recuerda el orden seleccionado,media
+El boton de guardar se ve demasiado ancho,baja
+El archivo importado queda en revision antes de procesarse,media
+El mensaje de error visual no debe sonar critico,baja
+Cambiar la frase de confirmacion de compra,baja
+El sistema de matricula asigna vacantes a grados incorrectos,alta
+El módulo de caja no abre y hay clientes esperando,alta
+El panel muestra datos desactualizados,media
+No entra nadie al portal luego del cambio de dominio,alta
+El sistema marca como pagado sin recibir dinero,alta
+El panel de pedidos muestra estado anterior por minutos,media
+Solicito ajustar el tamaño de fuente del título,baja
+Las alertas de documentos vencidos llegan despues de la hora configurada,media
+Alinear los precios a la derecha en tienda,baja
+El sistema muestra usuario activo unos minutos despues de salir,media
+Quitar una coma innecesaria del correo de aviso,baja
+El modulo de usuarios tarda al desactivar cuentas antiguas,media
+La busqueda de usuarios no filtra por correo secundario,media
+Ningun vendedor puede abrir la pantalla de cobro,alta
+La integracion con banco rechazo todos los pagos del dia,alta
+Ajustar tamaño de los numeros en dashboard,baja
+Actualizar los colores de prioridad en el tablero,baja
+Hay un espacio raro junto al precio del carrito,baja
+Hay un detalle de alineación en el formulario,baja
+El sistema cae al guardar cualquier pago nuevo,alta
+El dashboard de rectoria se congela unos segundos al entrar,media
+El stock reservado se libera con retraso al cancelar pedido,media
+Ajustar el color de fondo de las filas pares,baja
+La pagina de pagos se queda cargando solo con tarjetas viejas,media
+El sistema de reportes consume CPU y detiene produccion,alta
+El informe de caja tarda si se agregan notas manuales,media
+El sistema manda recordatorio repetido a ciertos contactos,media
+El panel de reclamos tarda en mostrar comentarios recientes,media
+El panel de pedidos se actualiza con retraso despues de pagar,media
+El sistema de permisos abrio contabilidad a usuarios basicos,alta
+El reporte de inventario requiere esperar mas de lo usual,media
+La pantalla de usuarios muestra error fatal al cargar,alta
+Quiero cambiar el color del botón principal,baja
+El servidor de autenticacion no renueva sesiones corporativas,alta
+El color del aviso de pago exitoso debe ser mas claro,baja
+El modulo de archivos borro carpetas completas,alta
+El correo de restablecimiento cae tarde en cuentas externas,media
+La busqueda por codigo de producto tarda mas que antes,media
+La autenticacion unica bloquea a docentes y alumnos,alta
+El avatar inicial usa iniciales equivocadas,baja
+Corregir una letra sobrante en el mensaje final,baja
+El calendario de matriculas tarda al cambiar de grado,media
+La API de usuarios expone informacion sensible en respuestas publicas,alta
+No se puede acceder al sistema administrativo,alta
+Agregar nota de ayuda en carga de Excel,baja
+Reducir espacio entre tarjetas del catalogo,baja
+La imagen de producto sugerido aparece recortada,baja
+El aviso de archivo pesado necesita redaccion mas clara,baja
+Cambiar diseño de tarjeta para promociones menores,baja
+Quitar sombra excesiva del modal de usuarios,baja
+El correo de bienvenida cae en spam para pocos dominios,media
+El texto de bienvenida suena muy formal y deseo otro tono,baja
+Actualizar imagen de muestra del comprobante,baja
+Los administradores perdieron acceso al panel de control central,alta
+La intranet escolar redirige a una pagina de error global,alta
+La frase de validacion suena muy tecnica,baja
+Se cruzaron conversaciones entre clientes en atencion,alta
+Las facturas se crean con numero repetido en produccion,alta
+El sistema guarda observaciones pero no avisa de inmediato,media
+El modulo de asistencia se congela al filtrar por grado,media
+Se cayeron ventas web y presenciales al mismo tiempo,alta
+Se perdieron notas de estudiantes despues del cierre del curso,alta
+No se puede ingresar a ningun modulo administrativo desde la red interna,alta
+El correo de factura llega sin logo algunas veces,media
+Cambiar fondo de tarjeta informativa en soporte,baja
+La app de ventas bloquea cada terminal al confirmar pedido,alta
+El sistema tarda en procesar archivos grandes,media
+Alinear numero de alertas con campana,baja
+La base de auditoria demora con fechas de varios años,media
+La tienda virtual no calcula totales y frena el checkout,alta
+El checkout queda roto y se pierden todas las compras,alta
+El sistema marca sesion vencida solo a algunos agentes,media
+El sistema bloquea la creación de pedidos urgentes,alta
+La base de datos de produccion entra en bloqueo total,alta
+El modulo de descuentos tarda al validar reglas familiares,media
+Reducir el alto del banner de matriculas,baja
+La busqueda del dashboard no filtra bien por asesor,media
+El enlace de soporte debe ir antes que privacidad,baja
+Mover la nota legal al final del recibo,baja
+Hay errores ocasionales al cargar imágenes,media
+El texto del banner menciona un ciclo anterior,baja
+El nombre del modulo ayuda debe ir en minusculas,baja
+El login de administradores quedo invalidado tras cambio de clave,alta
+El proceso nocturno dejo inaccesible el dashboard ejecutivo,alta
+Actualizar el color de etiquetas en atencion,baja
+Agregar un subtitulo breve al reporte de caja,baja
+Ajustar padding del formulario de contraseña,baja
+Quitar un espacio doble en correo automatico,baja
+Reordenar accesos del modulo de cobranzas,baja
+La lista de pedidos se actualiza despues de cambiar pestaña,media
+El pago por billetera queda en revision antes de confirmarse,media
+La base transaccional no responde durante apertura de cajas,alta
+La firma digital no funciona y contratos quedan sin validar,alta
+El sistema muestra mensajes anteriores en el chat por momentos,media
+Alinear el logo con el nombre de la institucion,baja
+El espacio bajo el banner de inscripciones sobra,baja
+La foto de perfil predeterminada se ve oscura,baja
+Algunos adjuntos PDF no previsualizan en Safari,media
+El control de stock permite vender productos agotados masivamente,alta
+El archivo descargado queda con nombre temporal a veces,media
+El icono de archivo no coincide con el resto,baja
+El modulo de caja imprime comprobantes de otros clientes,alta
+El certificado de pagos sale con datos de otro usuario,alta
+Las ordenes pagadas desaparecen antes de llegar a bodega,alta
+La pagina de ayuda carga imágenes despues del texto,media
+La exportación de datos demora más de lo esperado,media
+Reubicar el logo en los correos de cobranza,baja
+Corregir la palabra contrasena en la ayuda de login,baja
+El portal de pagos se queda cargando y las cajas no cobran,alta
+El panel de administracion pierde seleccion al volver atras,media
+Ajustar el espaciado entre tarjetas de dashboard,baja
+La carga de dashboard mejora al limpiar cache,media
+Cambiar imagen superior en pagina de apoderados,baja
+La exportacion de inventario falla solo con nombres largos,media
+Cambiar la fuente de los totales del dashboard,baja
+Quitar negrita del subtitulo de dashboard,baja
+Algunos pagos se registran en lote con demora,media
+El panel de ayuda necesita titulos mas pequeños,baja
+La lista de permisos se demora al abrir equipos grandes,media
+Quiero ajustar el logo que aparece en el recibo,baja
+Corregir nombre de sede en pantalla inicial,baja
+El sistema tarda al adjuntar documentos desde red local,media
+El sistema conserva datos viejos hasta cerrar sesion,media
+El correo de recuperacion llega despues de diez minutos,media
+El panel de documentos no muestra miniaturas escaneadas,media
+Los pedidos pagados aparecen anulados para clientes mayoristas,alta
+Ajustar ancho del selector de periodo escolar,baja
+La sincronizacion con ERP borro codigos de producto,alta
+La pagina de promociones conserva textos antiguos unos minutos,media
+El texto de reportes mensuales deberia decir informes,baja
+Algunos pagos de billetera quedan en revision temporal,media
+El texto de matricula aprobada debe decir inscripcion lista,baja
+No se puede activar ningun usuario nuevo de soporte,alta
+La imagen del usuario queda un poco recortada,baja
+El correo automatico conserva una plantilla anterior por momentos,media
+Cambiar el color del aviso sin resultados,baja
+Cambiar texto de estado por revisar,baja
+El tooltip de stock contiene una palabra mal escrita,baja
+Algunos codigos de barras tardan en validarse,media
+La pagina de pago se queda pensando cuando el navegador autocompleta datos,media
+El correo con comprobante llega sin adjunto en pocos casos,media
+La base de datos corta conexion y no permite facturar,alta
+La tabla de pagos quedo corrupta y no valida operaciones,alta
+Ajustar interlineado del detalle de deuda,baja
+La página carga pero algunos datos aparecen tarde,media
+El separador de secciones se ve demasiado marcado,baja
+El sistema guarda pago manual pero tarda en reflejar saldo,media
+No se puede ingresar al backoffice ni con cuentas admin,alta
+El sistema guarda la venta aunque muestra aviso raro,media
+El portal de atencion expone conversaciones privadas al cliente equivocado,alta
+El texto de stock bajo deberia ser mas breve,baja
+El dashboard ejecutivo dispara error fatal al iniciar sesion,alta
+Los correos automaticos salen con varios minutos de cola,media
+El texto del correo de recuperacion necesita saludo,baja
+El buscador de productos ignora codigos con espacios,media
+El icono del carrito se ve distinto en modo oscuro,baja
+Actualizar la frase del correo de bienvenida,baja
+El panel de atencion demora al abrir conversaciones viejas,media
+Ajustar posicion del sello digital en constancia,baja
+Cambiar el logo pequeño del recibo escolar,baja
+Usuarios de una sede reportan lentitud en reportes,media
+El login de empleados se inhabilito tras actualizar el servidor,alta
+Cambiar el color del contador de tickets,baja
+El texto del stock minimo tiene una letra de mas,baja
+Cambiar el orden visual de columnas en inventario,baja
+El login corporativo falla y bloquea el inicio de jornada,alta
+Agregar una frase de bienvenida para padres,baja
+La vista de matriculas se refresca con varios segundos de demora,media
+El texto error en rojo aparece por estilo aunque no falla nada,baja
+El sistema tarda al cambiar de usuario administrador,media
+El pago con tarjeta queda aprobado pero la deuda sigue activa para todos,alta
+El sistema de cobranza no aplica pagos y acumula moras falsas,alta
+La base responde lenta en consultas de historial,media
+El panel de atencion muestra conversaciones equivocadas,alta
+El archivo de alumnos se importa aunque muestra alerta amarilla,media
+Matriculas aprobadas desaparecen del panel de secretaria,alta
+El sistema devuelve error al intentar guardar cualquier registro,alta
+El reporte de cobranza no conserva rango elegido,media
+Quisiera agregar un logo en la pantalla inicial,baja
+El sistema de inventario borro lotes completos despues del ajuste,alta
+El control de usuarios asigno rol admin por error masivo,alta
+El sistema duplico deudas a todos los clientes,alta
+El portal de padres muestra deuda de otra familia,alta
+El catalogo completo aparece vacio en la tienda virtual,alta
+Cambiar la imagen de muestra del dashboard,baja
+Reporte semanal sale completo pero demora bastante,media
+El sistema sube imagenes pero no muestra miniatura enseguida,media
+El titulo de productos tiene una letra de mas,baja
+El sistema administrativo congela servidores al entrar a reportes,alta
+El mensaje de pedido enviado tiene tono muy serio,baja
+Las miniaturas del catalogo se ven tarde en Firefox,media
+Cambiar mensaje de sesion expirada por uno mas simple,baja
+La tienda no refresca promociones hasta cerrar sesion,media
+Hay un pequeño margen que se ve diferente,baja
+La plataforma no responde y se detuvo la atención,alta
+La tienda aplica descuento total por error en todos los carritos,alta
+La mesa de ayuda no puede responder porque no abren los casos,alta
+La conciliacion de pagos se queda revisando un lote pequeño,media
+El servicio central no arranca despues de reiniciar,alta
+Algunos clientes ven pedidos recientes al cabo de unos minutos,media
+La base de datos no responde y el sistema está detenido,alta
+El sistema no actualiza el stock inmediatamente,media
+El modulo de inventario permite guardar pero tarda demasiado,media
+La base de datos responde timeout en cada consulta critica,alta
+El icono de tienda se ve pixelado,baja
+Alinear mejor el numero de stock en la ficha,baja
+El nombre de usuario queda pegado al rol,baja
+La tienda no permite finalizar compras desde la medianoche,alta
+Cambiar el orden de botones en el modal de pago,baja
+El reporte mensual muestra algunos datos incompletos,media
+La tienda muestra productos repetidos hasta refrescar,media
+El sistema bloquea el ingreso de usuarios activos,alta
+El inicio de sesion falla con error de servidor para todos,alta
+Agregar una linea de ayuda en el formulario de matricula,baja
+El titulo de la tienda virtual necesita otra fuente,baja
+La carga de archivos muestra porcentaje superior a cien,media
+Algunos pagos con QR aparecen al final del dia,media
+Cambiar etiqueta de reporte final por cierre final,baja
+Hacer mas pequeño el logo del correo de factura,baja
+La importacion de precios dejo importes en cero para todo el catalogo,alta
+La importacion de usuarios sobrescribio correos institucionales,alta
+No se puede cerrar ninguna venta desde terminales fisicas,alta
+Quiero cambiar el tamaño de una imagen,baja
+La facturacion masiva fallo y dejo cientos de comprobantes pendientes,alta
+Poner mayuscula inicial en atencion al cliente,baja
+El mensaje de error de formulario debe sonar mas simple,baja
+Agregar nota informativa en pantalla de pagos,baja
+Algunos correos de factura caen en cola retrasada,media
+Cambiar estilo de etiqueta enviado parcialmente,baja
+Algunos reportes programados se envian a una hora distinta,media
+El panel de reportes necesita mas aire entre filtros,baja
+La tienda virtual carga lenta despues de publicar productos,media
+La base de datos reporta corrupcion en pedidos,alta
+El sistema eliminó datos de clientes por error,alta
+El formulario de proveedores tarda al validar RUC,media
+El formulario de usuario acepta datos pero tarda en cerrar,media
+Algunos pagos quedan pendientes antes de aparecer como aprobados,media
+El reporte obligatorio de finanzas no descarga y hoy vence,alta
+Agregar logo del colegio en plantilla de comunicado,baja
+La pantalla de pagos muestra cargando mas de lo esperado,media
+El servidor de imagenes caido impide validar documentos,alta
+El panel de cobranzas calcula mora falsa para todos los clientes,alta
+Algunas sesiones se cierran antes durante uso en movil,media
+La intranet muestra calificaciones de otros alumnos,alta
+La busqueda de clientes por telefono toma mas de lo usual,media
+Mover la fecha debajo del nombre del alumno,baja
+El sistema muestra hora desfasada en algunos eventos,media
+El modulo de stock no deja recepcionar mercaderia urgente,alta
+El correo de invitacion no llega a dominios especificos,media
+Algunas imagenes de perfil quedan giradas en tablet,media
+Cambiar estilo de etiqueta nuevo producto,baja
+El contador de stock minimo queda atrasado en el resumen,media
+La previsualizacion de adjuntos no carga en la primera apertura,media
+El correo de activacion llega sin firma en ciertos dominios,media
+No se puede crear ningun ticket desde el portal publico,alta
+La pasarela muestra pendiente aunque luego confirma sola,media
+El sistema envia recibos en lote con unos minutos de demora,media
+No hay acceso a inventario para preparar pedidos pendientes,alta
+Algunos adjuntos cambian de nombre al descargarse,media
+El portal de clientes envia comprobantes con identidad equivocada,alta
+La carga de certificados escolares se pausa y continua,media
+Cambiar el orden del menu lateral por preferencia,baja
+El borde del campo correo se ve muy marcado,baja
+El tablero administrativo se congela brevemente al ordenar columnas,media
+Cambiar el logotipo de la tienda en comprobantes,baja
+Corregir tilde faltante en modulo de pagos,baja
+La tienda muestra recomendaciones viejas hasta actualizar,media
+Se duplicaron saldos y contabilidad no puede cerrar,alta
+Corregir un espacio antes del signo de pregunta,baja
+El servicio de imagenes no carga documentos de identidad,alta
+Cambiar la foto circular por una cuadrada en perfil,baja
+El sistema muestra error 500 en producción,alta
+El sistema no permite anular pagos duplicados masivos,alta
+La etiqueta de dashboard se debe traducir a panel,baja
+La pagina de stock se congela si hay muchos filtros,media
+Agregar acento a informacion en el menu,baja
+La grilla de usuarios no conserva pagina seleccionada,media
+Los reportes de asistencia terminan pero quedan mucho tiempo en cola,media
+El sistema no reconoce ningun usuario valido,alta
+Hay desalineacion leve en columna de impuestos,baja
+Algunas sesiones expiran antes de lo configurado,media
+El sistema de soporte borra respuestas antes de enviarlas al cliente,alta
+Ventas detenidas porque la tienda virtual no crea pedidos,alta
+La base de pagos quedo bloqueada por una migracion fallida,alta
+El sistema de turnos quedo caido y se formo cola en atencion,alta
+La carga de alumnos por Excel muestra progreso impreciso,media
+La actualizacion dejo bloqueadas las ventas presenciales,alta
+El panel de atencion no ordena bien mensajes recientes,media
+El motor de facturacion rechaza ventas validas con error fiscal,alta
+Necesitamos actualizar la foto de portada de la tienda,baja
+La plataforma queda inusable cuando abre el dashboard,alta
+El modulo de reportes responde mejor despues de limpiar cache,media
+El filtro de inventario requiere aplicar dos veces,media
+La intranet redirige a error al abrir cualquier curso,alta
+El pago queda pendiente y luego cambia a aprobado,media
+El buscador de ordenes no reconoce letras mezcladas con numeros,media
+El logo en comprobante impreso sale muy chico,baja
+La foto de portada se ve antigua para la campaña,baja
+El dashboard de ventas carga por partes en hora punta,media
+El stock de sucursales se actualiza al final del turno,media
+Corregir una letra sobrante en aviso final,baja
+Quiero que el botón sea un poco más grande,baja
+La base esta lenta solo en consultas de auditoria,media
+Los reportes de cierre salen en blanco y contabilidad no puede declarar,alta
+Hay retraso al cargar imágenes del catálogo,media
+La vista de clientes muestra direccion anterior por un rato,media
+Algunos archivos adjuntos no abren en el navegador integrado,media
+El reporte de cierre legal no se crea y vence hoy,alta
+Hay un pequeño error ortográfico en la página de ayuda,baja
+Algunas imagenes del catalogo no cargan en red lenta,media
+El modulo de compras deja todas las ordenes en estado perdido,alta
+Cambiar imagen de portada en pagina de padres,baja
+El dashboard muestra cifras antiguas hasta refrescar dos veces,media
+Algunos correos de bienvenida llegan con asunto vacio,media
+El modulo de pagos esta en mantenimiento inesperado y no cobra,alta
+El dashboard administrativo carga los widgets en orden distinto,media
+La tabla de notas finales quedo sin registros visibles,alta
+Urgente cambiar el color del boton de campaña,baja
+La tienda redirige a una pagina vacia despues de cada compra,alta
+Todas las operaciones devuelven timeout desde produccion,alta
+Quiero cambiar una imagen de portada,baja
+La tienda registra compras sin validar pago bancario,alta
+El titulo del panel debe decir resumen general,baja
+La conciliacion bancaria marca todas las operaciones como rechazadas,alta
+La pasarela externa confirma cobros con moneda equivocada,alta
+Las ventas presenciales quedan retenidas en estado temporal,alta
+El encabezado de inventario necesita otro color,baja
+La intranet escolar tarda al enviar comunicados por grado,media
+Actualizar nombre de categoria accesorios escolares,baja
+El sistema no permite iniciar sesión a ningún usuario,alta
+El buscador de productos requiere escribir el codigo completo,media
+El aviso de cupos disponibles usa frase confusa,baja
+La importacion de alumnos es correcta pero lenta,media
+La exportacion de productos se queda en cola pero termina,media
+El dashboard de almacen tarda al cargar graficos por zona,media
+Los usuarios reportan pérdida de información sensible,alta
+Ajustar el padding del boton crear usuario,baja
+La conciliacion de stock tarda entre sedes,media
+Algunos comprobantes demoran en aparecer en el portal del cliente,media
+El dashboard financiero muestra cifras parciales al entrar,media
+La imagen del producto ocupa mucho espacio,baja
+Solicito cambiar una palabra del mensaje de bienvenida,baja
+Hay un pequeño detalle visual en una tarjeta,baja
+La vista de caja muestra totales parciales hasta recalcular,media
+Cambiar el orden de tarjetas en inicio,baja
+El carrito tarda en recalcular envio con direccion nueva,media
+La etiqueta archivo pendiente no se entiende,baja
+La lista de productos se congela breve al cambiar pagina,media
+La pasarela retorna exito falso y no transfiere fondos,alta
+El repositorio de documentos escolares muestra archivos de otros grados,alta
+La base de datos escolar rechaza conexiones de la intranet,alta
+El portal escolar no permite publicar notas oficiales,alta
+Corregir la palabra admision en un aviso,baja
+El titulo del dashboard deberia decir panel principal,baja
+Poner titulo mas corto en reporte de ventas,baja
+Algunas fotos suben rotadas desde celulares,media
+Necesito cambiar el texto de bienvenida,baja
+La intranet conserva comunicado anterior por unos minutos,media
+El sistema no deja crear usuarios para atencion de emergencia,alta
+El portal escolar muestra aviso viejo al iniciar,media
+Ajustar espaciado del resumen de pedido,baja
+Urgente poner el logo de la feria en la portada,baja
+Cambiar el icono de notificacion del dashboard,baja
+Reordenar accesos rapidos del panel administrativo,baja
+El conteo de tickets abiertos queda desfasado unos minutos,media
+El buscador de matriculas no encuentra apellidos compuestos,media
+El fondo del modal de usuarios se ve opaco,baja
+El sistema guarda productos nuevos pero no limpia el formulario,media
+El reporte de asistencia demora cuando se filtra por sede,media
+Cambiar la etiqueta alumno activo por estudiante activo,baja
+Solicito cambiar el icono de una sección,baja
+El sistema muestra error temporal al subir archivo pequeño,media
+El panel de administracion carga perfiles vacios y no deja asignar permisos,alta
+La pantalla de ayuda carga articulos sin orden alfabetico,media
+La descarga de contratos falla una vez y luego funciona,media
+El historial de tickets tarda cuando se filtra por agente,media
+El historial de pagos tarda al abrir clientes antiguos,media
+El contador de reclamos se actualiza solo al recargar,media
+La importacion masiva borro alumnos activos,alta
+La actualizacion de precios tarda en reflejarse en la tienda,media
+Cambiar el tamaño de fuente en el pie del reporte,baja
+Cambiar texto de crear por registrar,baja
+El panel de archivos no previsualiza documentos escaneados,media
+Las notas de estudiantes se muestran tarde en el portal,media
+La aplicacion web reinicia cada vez que un supervisor entra,alta
+El listado de permisos aparece incompleto hasta ordenar,media
+La intranet no permite registrar evaluaciones finales y direccion espera actas,alta
+La tienda calcula envio tarde para distritos nuevos,media
+El modulo de admision no acepta documentos y vence plazo hoy,alta
+El modulo de atencion se retrasa al transferir chats,media
+Todos los correos de recuperacion fallan y nadie accede,alta
+El modulo de pagos masivos detuvo la nomina de cobros,alta
+El modulo de matriculas no lista grados ni vacantes,alta
+El mensaje inicial tiene tono muy serio,baja
+El texto de pago observado podria ser menos confuso,baja
+El portal estudiantil muestra datos de alumnos equivocados,alta
+El panel de alumnos expone notas privadas a perfiles no autorizados,alta
+Mover enlace de politicas al menu inferior,baja
+Corregir espacio antes de dos puntos en ayuda,baja
+La base de datos rechaza escritura en tablas de inventario,alta
+Cambiar etiqueta de cliente nuevo por nuevo contacto,baja
+Cambiar el orden de iconos en la barra inferior,baja
+El margen de la ficha de producto se ve apretado,baja
+La tabla de inventario deberia mostrar unidades primero,baja
+El filtro de inventario no aplica hasta tocar enter,media
+El sistema no actualiza el contador de mensajes hasta entrar,media
+Cambiar la etiqueta archivo cargado por documento listo,baja
+Algunos alumnos ven pagos recientes despues de cerrar sesion,media
+Reportes regulatorios inaccesibles antes del envio obligatorio,alta
+El mensaje de bienvenida para agentes esta muy seco,baja
+El stock quedo en cero para todo el catalogo,alta
+El panel de inventario devuelve pantalla negra a toda bodega,alta
+El mensaje de pago pendiente podria ser mas claro,baja
+La base de usuarios perdio asociaciones con sedes,alta
+El pie de pagina del reporte necesita fecha actual,baja
+Cambiar el tamaño del titulo en la ficha de cliente,baja
+El portal de clientes pide recargar despues de pagar,media
+La ficha de cliente guarda datos cruzados entre cuentas,alta
+La pasarela registra cobros sin notificar al comercio,alta
+Cambiar el tamaño del avatar de usuario,baja
+La plataforma muestra informacion financiera de clientes ajenos,alta
+El sistema guarda imagenes pero tarda en optimizarlas,media
+El servidor de archivos no responde y nadie descarga contratos,alta
+La pagina de pedidos no recuerda filtros personalizados,media
+El sistema de archivos elimino comprobantes del mes,alta
+Los pagos con QR quedan cobrados sin numero de operacion,alta
+Algunos archivos CSV generan advertencia pero se importan,media
+Los archivos de admision subidos hoy ya no aparecen en expediente,alta
+La tabla de matriculas cambio alumnos entre secciones,alta
+Las imagenes del banner tardan demasiado en reemplazarse,media
+El stock del producto cambia al refrescar manualmente,media
+Cambiar el nombre de la pestaña productos destacados,baja
+El correo de invitacion llega duplicado a pocos contactos,media
+Matriculas presenciales no se registran por falla del sistema,alta
+Algunos productos nuevos no sincronizan con la web movil,media
+El comprobante aparece disponible con retraso en el perfil,media
+Hay un detalle de alineacion en columna de totales,baja
+El sistema cambia prioridades de tickets sin autorizacion masiva,alta
+La tienda muestra catalogo de otra empresa a clientes,alta
+Ajustar ancho del campo codigo en inventario,baja
+La base transaccional marca interbloqueo en cada venta,alta
+Algunos enlaces de documentos tardan en habilitarse,media
+La pantalla de asistencia escolar queda inutilizable al cerrar el dia,alta
+La plataforma escolar se queda cargando en todos los cursos,alta
+El sistema se siente lento pero solo en la vista de archivos,media
+La plataforma de soporte dejo a todos los agentes desconectados,alta
+Cambiar nombre visible de administracion general,baja
+Cambiar frase de descarga lista por archivo listo,baja
+El sistema guarda cambios pero no muestra confirmacion inmediata,media
+Urjente corregir el banner de descuentos,baja
+La cola de correos envio claves temporales a destinatarios incorrectos,alta
+Los usuarios ven pedidos de otras cuentas al entrar,alta
+El buscador de ayuda ignora sinonimos comunes,media
+La tienda mantiene el carrito anterior unos minutos,media
+El portal de soporte rechaza credenciales de todo el equipo,alta
+La conciliacion entre sedes queda pendiente hasta el siguiente ciclo,media
+Modificar el orden de campos en ficha de cliente,baja
+Cambiar la frase de compra recibida,baja
+El mensaje de bienvenida tiene tono demasiado tecnico,baja
+Cambiar el estilo del chip de pedido entregado,baja
+La portada de inscripciones necesita una imagen actual,baja
+La factura electronica queda rechazada para cada operacion,alta
+El checkout permite confirmar pedidos sin validar direccion ni pago,alta
+El panel de chats muestra mensajes repetidos hasta refrescar,media
+Mejorar el texto alternativo de imagen de perfil,baja
+El sistema no registra devoluciones y caja queda descuadrada,alta
+La base principal quedo sin espacio y rechaza registros,alta
+Corregir una coma en el texto de ayuda,baja
+Ajustar la altura del banner de promociones,baja
+La base de datos de clientes no acepta nuevas escrituras,alta
+La intranet demora al abrir materiales del ciclo anterior,media
+No se pueden registrar reclamos y central esta colapsada,alta
+El texto de stock disponible podria ser mas corto,baja
+La imagen del voucher ocupa demasiado espacio,baja
+Cambiar fondo del aviso informativo por tono neutro,baja
+La frase de stock reservado necesita simplificarse,baja
+La tienda cambia direcciones de entrega entre compradores,alta
+El formulario de reclamos no envia casos y clientes esperan,alta
+El nombre del filtro principal no es claro,baja
+La miniatura de uniforme requiere borde mas fino,baja
+Todos los adjuntos de contratos se descargan corruptos,alta
+Quisiera mover el boton de soporte al lado derecho,baja
+El enlace de terminos deberia estar mas visible,baja
+El enlace de privacidad queda muy abajo,baja
+Las fotos de perfil tardan en verse despues de subirlas,media
+La tienda muestra imagenes anteriores hasta limpiar la cache,media
+La tienda confirma compras sin guardar datos de entrega,alta
+El correo de confirmación llega con retraso,media
+Los pedidos de tienda se crean sin detalle de productos,alta
+El titulo de matriculas debe ir en plural,baja
+La pantalla de administracion queda negra luego del despliegue,alta
+Todas las sedes reportan caida del sistema de ventas,alta
+La agenda de atencion cancela citas sin autorizacion,alta
+Error crítico al procesar matrícula de varios estudiantes,alta
+El filtro de matriculas por turno demora al aplicar,media
+El formulario responde lento al seleccionar categoría,media
+La intranet escolar publica comunicados en cursos equivocados,alta
+El proceso de importacion reemplazo registros correctos,alta
+Un grupo de padres recibe comunicados con varios minutos de demora,media
+La base de inventario no responde y bodega queda parada,alta
+Corregir mayuscula en nombre de sede,baja
+El sistema se cayó durante una operación importante,alta
+El dashboard operativo no abre en plena reunion de crisis,alta
+Ningun reporte legal se puede descargar antes del plazo,alta
+El cambio de rol aparece despues de cerrar y entrar,media
+El pie del dashboard debe mostrar version actual,baja
+Hay un texto con mayúscula incorrecta,baja
+No se puede generar ningun comprobante tributario,alta
+La vista de archivos adjuntos demora al cambiar pestañas,media
+El formulario de pago tiene un texto de ayuda confuso,baja
+El sistema tarda al enviar archivos por correo interno,media
+El inventario registra entradas pero tarda en reflejarlas,media
+Correos de confirmacion llegan duplicados a un grupo chico,media
+La lista de reclamos demora en aplicar estados,media
+Ajustar la sombra del modal de confirmacion,baja
+Algunos asesores ven tickets cerrados todavia visibles,media
+Corregir tilde faltante en la palabra sesion,baja
+Corregir el nombre del archivo descargable,baja
+El sistema de usuarios creo cuentas repetidas con permisos altos,alta
+Se dañaron archivos subidos por clientes durante la migracion,alta
+Ajustar la separación entre campos del login,baja
+Usuarios externos ven datos privados de otros clientes,alta
+El reporte de inventario abre pero sin ordenar columnas,media
+Cambiar el color de fondo del recibo impreso,baja
+Produccion devuelve error interno para clientes y operadores,alta
+Algunos articulos aparecen sin foto hasta refrescar,media
+Ajustar la alineacion del menu de inventario,baja
+El icono de calendario no combina con los demas,baja
+Cambiar nombre del modulo asistencia diaria,baja
+La tienda recibe pagos pero no crea comprobantes,alta
+El servidor de adjuntos entrega archivos incompletos masivamente,alta
+Mejorar texto alternativo de foto del producto,baja
+Se duplicaron pagos y hay reclamos de clientes,alta
+El formulario de soporte borra borradores al adjuntar imagen,media
+El listado de alumnos se duplica visualmente hasta refrescar,media
+El panel de soporte asigna todos los tickets a nadie,alta
+Necesito corregir una palabra mal escrita,baja
+El portal de padres rechaza credenciales correctas de toda una sede,alta
+Inventario actualiza cantidades despues de varios minutos,media
+La web de ventas muestra error al entrar al checkout,alta
+La sección de notificaciones no se actualiza siempre,media
+El panel de matricula masiva se cerro con datos perdidos,alta
+El mensaje sin permisos debe sonar menos tecnico,baja
+El servidor de certificados escolares entrega archivos corruptos,alta
+La tabla de usuarios tarda si se filtra por ultimo acceso,media
+El encabezado de correos debe usar la marca nueva,baja
+La respuesta del chat aparece despues de recargar la conversacion,media
+La tienda deja finalizar compras con cuentas suspendidas,alta
+El mensaje de base de datos en mantenimiento necesita otro texto,baja
+La tienda muestra precios en cero para productos activos,alta
+El sistema muestra datos antiguos hasta actualizar la página,media
+Solicito agregar una descripción más larga en mi perfil,baja
+La busqueda de usuarios falla con nombres abreviados,media
+El panel de produccion queda inaccesible para supervisores,alta
+Cambiar la palabra cliente por usuario en una pantalla,baja
+El buscador de pedidos ignora codigos escritos con espacios,media
+Los agentes quedan sin bandeja de tickets en plena atencion,alta
+El enlace de recuperar acceso se ve escondido,baja
+Reportan perdida de archivos adjuntos en tickets cerrados,alta
+Ajustar el espaciado entre filtros de reportes,baja
+Cambiar imagen de fondo del panel de soporte,baja
+El filtro de stock no incluye productos recien creados,media
+La tienda mantiene variantes agotadas hasta la proxima sincronizacion,media
+El sistema de stock libera reservas ya despachadas,alta
+El módulo de inventario dejó de funcionar completamente,alta
+Algunos usuarios pierden filtros guardados despues de actualizar,media
+Corregir una tilde en el mensaje de matrícula,baja
+Algunos clientes no ven el boton de descarga al instante,media
+Agregar texto guia al filtro de fechas,baja
+La tienda virtual muestra stock antiguo por unos minutos,media
+El panel de administracion habilito opciones privadas a usuarios comunes,alta
+El portal de soporte no permite crear tickets urgentes,alta
+Corregir mayuscula en la palabra Administracion,baja
+Cambiar el nombre del tab reportes por informes,baja
+Algunos archivos grandes muestran progreso detenido,media
+El portal de clientes abre pero se siente pesado,media
+El informe de caja abre pero tarda en calcular totales,media
+La carga masiva genero alumnos duplicados y bloqueo secretaria,alta
+El aviso de pedido pendiente tiene redaccion confusa,baja
+No puedo registrar ventas y el negocio está detenido,alta
+Las matriculas online cobran pero no inscriben al alumno,alta
+Corregir salto de linea en descripcion de producto,baja
+No carga ninguna imagen de documentos y verificacion se detuvo,alta
+El archivo adjunto se descarga con nombre generico a veces,media
+El portal de matricula borra datos al pasar al segundo paso,alta
+El buscador no encuentra algunos registros,media
+El sistema envia notas oficiales a correos de otros apoderados,alta
+El stock de tienda fisica se actualiza al cerrar caja,media
+El icono de carrito necesita mejor contraste,baja
+Matriculas guardadas aparecen en secretaria con retraso,media
+Ajustar espacio entre columnas del reporte PDF,baja
+Mover el logo unos pixeles hacia arriba,baja
+Agregar logo de marca al correo de pedido,baja
+El sistema cambia estados de matricula sin intervencion humana,alta
+La base de productos quedo vacia despues de sincronizar proveedores,alta
+El panel de control queda inaccesible tras cambiar configuracion global,alta
+Cambiar ilustracion de portada en intranet escolar,baja
+El sistema muestra saldo negativo a todos los estudiantes,alta
+El portal de reclamos se cae al crear cualquier caso,alta
+La etiqueta de entrega parcial usa mucho texto,baja
+Todos los archivos subidos hoy aparecen dañados,alta
+No se puede subir ningun documento requerido por auditoria,alta
+Corregir admision escrito con doble d,baja
+La pantalla de cobranzas queda vacia en todas las sedes,alta
+La tienda descuenta stock sin completar la compra,alta
+Solicito agregar una frase corta en la pantalla inicial,baja
+Ajustar tamaño del codigo QR en comprobante,baja
+Reemplazar el logo antiguo en los correos,baja
+El API de productos entrega precios incorrectos a todo el sitio,alta
+Cambiar foto de ejemplo en formulario de usuario,baja
+La intranet tarda en mostrar comunicaciones antiguas,media
+El sistema permite vender pero tarda en calcular descuentos,media
+Corregir doble espacio en descripcion de reporte,baja
+Poner el logo nuevo en pantalla de inicio,baja
+Algunas imagenes quedan pendientes hasta limpiar cache,media
+Deseo actualizar el texto de una sección informativa,baja
+Algunos productos no aparecen en la búsqueda,media
+La generacion de facturas quedo bloqueada en produccion,alta
+La lista de pedidos se queda pensando unos segundos,media
+El sistema web no acepta ningun archivo requerido para admision,alta
+El sistema de caja no permite cancelar operaciones cobradas,alta
+Algunos tickets cambian de estado despues de refrescar,media
+El numero de ticket se ve muy cerca del titulo,baja
+El motor de stock descuenta unidades de almacenes incorrectos,alta
+El sistema de caja no imprime ni guarda boletas,alta
+La lista de categorias se mueve despues de aplicar busqueda,media
+El portal de reclamos queda sin bandejas y soporte no atiende,alta
+Solicito mejorar el texto de una descripción,baja
+El panel de atencion asigna reclamos a usuarios deshabilitados,alta
+No se graban notas ni observaciones de tutoria en produccion,alta
+El chat de soporte demora en mostrar mensajes antiguos,media
+La descarga de certificados funciona despues de reintentar,media
+El texto legal del pie de pagina esta desactualizado,baja
+Quiero actualizar el texto del pie de página,baja
+Deseo reemplazar una imagen decorativa,baja
+La pagina de administracion no actualiza avatar enseguida,media
+Todas las sedes ven error al validar documentos de identidad,alta
+Los reportes descargados tardan en aparecer en carpeta,media
+Algunos usuarios requieren reintentar para descargar constancia,media
+Algunos correos automáticos llegan duplicados,media
+Agregar descripcion a tarjetas de reportes,baja
+Agregar una leyenda corta en grafico de atencion,baja
+El sistema de soporte asigna reclamos criticos a cuentas borradas,alta
+El resumen de stock cambia despues de segunda consulta,media
+El servicio de correos envia claves a direcciones equivocadas,alta
+El sistema permite matricular pero no muestra constancia al toque,media
+Poner una imagen nueva en la pantalla de ayuda,baja
+La base de datos de produccion devuelve lectura inconsistente,alta
+El enlace de ayuda queda pegado a la esquina,baja
+No puedo recuperar mi cuenta y tengo una entrega urgente hoy,alta
+La tienda duplica cada orden creada desde celulares,alta
+La pantalla de reportes tarda al cargar graficos anuales,media
+Agregar icono pequeño junto a reportes,baja
+El filtro de reportes pierde una opcion seleccionada,media
+El formulario de alumnos valida tarde los campos obligatorios,media
+El logo del colegio se ve pixelado en el PDF,baja
+Cambiar imagen lateral en la pantalla de login,baja
+Cambiar etiqueta docente activo por profesor activo,baja
+El almacen no puede despachar porque no ve pedidos aprobados,alta
+Corregir palabra mal escrita en ayuda de stock,baja
+El buscador de alumnos falla cuando escriben apellidos dobles,media
+El API de autenticacion responde caido en todas las sedes,alta
+El mensaje de archivo cargado aparece muy abajo,baja
+Mover el bloque de redes sociales en la portada,baja
+El boton de subir archivo parece muy pequeño,baja
+El stock se actualizo mal y vendimos productos inexistentes,alta
+Los comprobantes salen vacios y la atencion se detuvo,alta
+Cambiar la imagen de fondo del login,baja
+Los pedidos confirmados desaparecieron del panel de despacho,alta
+El sistema no sincroniza de inmediato los cambios de perfil,media
+Cambiar el estilo del enlace recuperar cuenta,baja
+La base de clientes entro en bloqueo y ventas no avanza,alta
+Algunos clientes reciben dos correos de seguimiento,media
+El correo de boleta tarda cuando hay muchos adjuntos,media
+El filtro de curso no recalcula el total de asistencias enseguida,media
+La miniatura de producto requiere marco mas delgado,baja
+La busqueda de alumnos por codigo responde irregular,media
+Ajustar la ubicacion del numero de orden,baja
+Cambiar tipografia del encabezado de intranet,baja
+El contador de tickets nuevos cambia solo despues de actualizar,media
+El pago en linea debita dinero y no crea recibo,alta
+El sistema permite guardar roles pero demora confirmacion,media
+La pantalla de login entra en bucle para todos,alta
+La etiqueta de usuario suspendido usa color muy intenso,baja
+La tienda se queda cargando al buscar tallas raras,media
+El sistema de ventas pierde conexion en cada caja abierta,alta
+El titulo del modal dice paga en vez de pago,baja
+El reporte de ventas por hora no actualiza enseguida,media
+El sistema dejo sin stock a todas las variantes,alta
+El login entra pero tarda mas de lo normal en validar,media
+El filtro por aula no actualiza el total de alumnos,media
+Pagos aprobados se muestran como deuda pendiente para todos,alta
+Ajustar la separacion de precios en carrito,baja
+El login queda congelado despues de aceptar terminos,alta
+El formulario de pago se queda pensando con tarjetas guardadas,media
+La pagina de categorias no muestra cambios hasta actualizar cache,media
+La pagina de productos mueve elementos al cargar imagenes,media
+El correo de confirmacion llega sin el adjunto algunas veces,media
+La aplicacion de bodega no sincroniza salidas confirmadas,alta
+El modulo de reportes legales genera documentos incompletos para todos,alta
+No funciona el sistema y la operación está paralizada,alta
+El panel de reportes se cae al generar cualquier documento,alta
+El informe de atencion se genera pero tarda bastante,media
+El helpdesk no registra mensajes entrantes y se pierden reclamos,alta
+La columna prioridad deberia tener otro ancho visual,baja
+El sistema reordena tarjetas del dashboard sin guardar preferencia,media
+La pantalla de pedidos queda cargando y ventas no avanza,alta
+Los archivos PDF suben bien pero la vista previa tarda,media
+Quiero modificar el estilo de una tarjeta informativa,baja
+La pantalla de roles no sincroniza permisos recien creados,media
+Agregar texto corto bajo el nombre del colegio,baja
+El menu de usuarios deberia decir equipo interno,baja
+La busqueda de inventario no encuentra codigos con guion bajo,media
+La pantalla de reportes pierde filtros al cambiar pestaña,media
+El modulo de caja demora al generar copia simple,media
+El sistema cobra pero no emite constancia de pago,alta
+El panel de pagos necesita subtitulo descriptivo,baja
+El formulario de pagos demora al cambiar moneda,media
+El envio de imagenes desde celular queda esperando un rato,media
+El sistema de colas asigna clientes a asesores inexistentes,alta
+Agregar texto breve a la tarjeta de inventario,baja
+Atencion al cliente no puede ver reclamos activos,alta
+El estado revision se lee mejor como en revision,baja
+El modulo de caja guarda pagos con fecha incorrecta general,alta
+El informe de stock se completa despues de reintentar,media
+El sistema de pagos rechaza todas las operaciones,alta
+El estado pendiente deberia mostrar una etiqueta corta,baja
+El aviso de sesion vencida necesita texto mas claro,baja
+El reporte de notas oficiales aparece en blanco para todo el colegio,alta
+El modulo de pagos a veces pide reintentar la tarjeta,media
+Algunos reportes quedan en procesando y luego terminan,media
+La cuenta de administrador principal no puede desbloquear usuarios,alta
+El boton cancelar podria ir antes de guardar,baja
+El carrito queda bloqueado para todo el sitio de ventas,alta
+La tabla de usuarios tarda cuando se ordena por rol,media
+Mover el boton de ayuda cerca del buscador,baja
+La pantalla de carga necesita otro mensaje,baja
+El login social falla ocasionalmente en celulares,media
+El aviso de pago observado llega tarde al operador,media
+Poner borde redondeado a las imagenes del catalogo,baja
+El control de matricula no respeta cupos y sobreinscribe aulas,alta
+Usuarios de soporte pierden borradores si cambian de pestaña,media
+La notificacion de stock bajo llega despues de reponer,media
+El stock reservado aparece duplicado hasta sincronizar,media
+Favor alinear el icono de carrito en la cabecera,baja
+La pagina de detalle abre lento con conexiones moviles,media
+La consulta de deudas responde tarde en horas de cierre,media
+El panel de administracion muestra permisos vacios,alta
+La caja central no registra ventas desde primera hora,alta
+Algunos productos importados no se ven en la app movil al momento,media
+El icono de inventario se ve distinto al estilo general,baja
+La tienda muestra precio promocional tarde en busquedas,media
+La frase de matricula enviada necesita otro cierre,baja
+La aplicacion administrativa entra en bucle de carga,alta
+La tienda vende sin registrar direccion de entrega,alta
+El mensaje de contraseña olvidada podria sonar mas claro,baja
+Los reportes funcionan pero demoran demasiado,media
+Cambiar la frase del aviso de stock bajo,baja
+La busqueda de tickets no reconoce numeros con guion,media
+Reordenar las opciones del menu de usuarios,baja
+El modulo de caja demora al cambiar metodo de pago,media
+Alinear el texto de los estados de pedido,baja
+La etiqueta documento pendiente no se entiende bien,baja
+La busqueda de reportes tarda si el rango es grande,media
+El chat muestra el nombre anterior del asesor por momentos,media
+Los pedidos de delivery se duplican en todas las sucursales,alta
+La subida de contratos falla con archivos muy pesados,media
+Las matriculas se confirman sin pago y ocupan vacantes,alta
+El modulo de reportes demora despues de varias consultas seguidas,media
+La grilla de clientes se desordena al volver desde detalle,media
+No abre el dashboard de operaciones para gerencia,alta
+Actualizar el saludo de bienvenida para familias nuevas,baja
+La búsqueda de matrículas tarda demasiado,media
+Se perdieron documentos de matricula subidos ayer,alta
+El formulario de cliente necesita separadores mas claros,baja
+El módulo de categorías carga lentamente,media
+Cambiar la etiqueta baja por solicitud menor,baja
+La plataforma de notas no abre y hoy cierran promedios,alta
+El titulo de usuarios internos aparece muy largo,baja
+El placeholder del campo cliente tiene ejemplo viejo,baja
+No se puede crear ningun usuario de caja para la apertura,alta
+El modulo de atencion borro historial de conversaciones activas,alta
+El sistema responde con lentitud al abrir pedidos historicos,media
+El modulo de inventario no refresca luego de conteo parcial,media
+Ajustar ancho del campo serie en productos,baja
+La intranet escolar impide ingresar asistencia de emergencia,alta
+La tabla de stock necesita encabezados mas cortos,baja
+Las cajas quedan lentas hasta impedir la venta presencial,alta
+El servicio de reportes tumba la intranet cuando se solicita resumen anual,alta
+El color azul del boton no combina con la marca,baja
+El servicio de autenticacion corporativa no emite sesiones validas,alta
+El portal administrativo responde 503 en produccion,alta
+El modulo de caja tarda al buscar cliente por RUC,media
+El servidor de reportes consume todo y tumba la plataforma,alta
+La pagina de login demora despues de cambiar la clave,media
+El reporte de alumnos inscritos demora con filtros amplios,media
+El inventario desaparecio luego de la carga masiva nocturna,alta
+El correo de invitacion debe mencionar al colegio,baja
+El modulo de usuarios elimino permisos de administradores,alta
+El servicio de colas no procesa mensajes de pago,alta
+No se puede restaurar contrasena y toda la sede depende de eso,alta
+Error crítico al guardar información de estudiantes,alta
+El reporte de asistencias demora al exportar a PDF,media
+El modulo de caja queda bloqueado al iniciar turno en todas las sedes,alta
+El proceso de stock nocturno dejo saldos inconsistentes masivos,alta
+Quitar palabra repetida en mensaje de cierre,baja
+Cambiar texto de tooltip en estado pagado,baja
+Actualizar el texto de bienvenida del portal docente,baja
+El sistema dejo de validar tarjetas en todas las cajas,alta
+El modulo de pagos muestra exito sin registrar transaccion interna,alta
+El panel de soporte tarda en transferir conversaciones,media
+La pantalla de productos no recuerda la pagina visitada,media
+El inventario por lote tarda al abrir fechas antiguas,media
+El panel de facturas demora al regresar desde vista previa,media
+El portal de clientes no abre y la mesa de ayuda esta saturada,alta
+Algunos recibos aparecen minutos despues de pagar,media
+Reubicar icono de usuario en cabecera,baja
+El logo debería verse un poco más centrado,baja
+El menu superior deberia mostrar ventas antes que ayuda,baja
+Cambiar el icono de usuario invitado,baja
+El sistema registra observaciones pero no actualiza el historial al instante,media
+La matricula se cancela sola al confirmar el pago,alta
+La integracion bancaria confirma pagos con montos cruzados,alta
+El texto urgente del banner solo debe verse en rojo,baja
+El historial de atencion no muestra comentarios nuevos al instante,media
+La etiqueta de carga masiva necesita frase corta,baja
+La tienda virtual muestra carrito ajeno a varios clientes,alta
+Los usuarios nuevos reciben acceso a informacion privada,alta
+El enlace de soporte queda muy pegado al borde,baja
+El sistema está lento desde ayer,media
+Hay un error visual en el borde de una tarjeta,baja
+El sistema de usuarios bloqueo cuentas activas masivamente,alta
+La validacion de cupones tarda en horas de alta demanda,media
+La base de pedidos rechaza nuevas ordenes durante campaña activa,alta
+El banner menciona una fecha pasada,baja
+Poner el logo actualizado en la pantalla de caja,baja
+La tabla de clientes pierde el ancho definido al refrescar,media
+El panel de inventario queda sin movimientos del dia,alta
+El boton de descarga deberia tener icono distinto,baja
+Los usuarios quedan atrapados en login sin mensaje,alta
+Los comprobantes se envian al correo de otro cliente,alta
+La tienda deja comprar productos bloqueados por retiro sanitario,alta
+Agregar descripcion corta a la opcion exportar,baja
+La confirmacion de matricula aparece despues de varios segundos,media
+El stock central se desordeno y no coincide con ninguna sede,alta
+La tienda genera ordenes duplicadas para cada compra completada,alta
+La plataforma de ayuda oculta reclamos abiertos de clientes,alta
+Poner una imagen mas clara en la pantalla inicial,baja
+El portal completo queda redirigiendo sin parar,alta
+Deseo agregar una imagen decorativa en la portada,baja
+La vista de reportes se congela por momentos,media
+Algunos usuarios ven accesos antiguos despues de cambiar de rol,media
+El modulo de inventario no abre despues de actualizar precios,alta
+El servicio de login devuelve token invalido a toda la red,alta
+Cambiar el texto del enlace ver mas detalles,baja
+El boton volver deberia estar a la izquierda,baja
+Cambiar orden de pestañas en perfil de alumno,baja
+Algunos usuarios reciben aviso duplicado de cambio de clave,media
+El portal administrativo muestra facturas de otras empresas,alta
+El menú tarda en responder en algunas pantallas,media
+La descarga de certificados pide reintentar una vez,media
+La vista movil necesita menos espacio entre filtros,baja
+La consulta de saldos responde con espera en cierre de mes,media
+Agregar un texto corto debajo del logo escolar,baja
+La tienda confirma pedidos sin descontar stock real,alta
+La pantalla de usuarios se actualiza con retraso,media
+El dashboard muestra totales antes de terminar todos los widgets,media
+El panel de ayuda no carga todos los articulos a la primera,media
+La aplicacion no levanta despues del despliegue,alta
+La exportacion de matriculas queda en espera antes de bajar,media
+Quiero cambiar el orden de los botones del menú,baja
+Cambiar el nombre de categoria sin asignar,baja
+El carrito calcula envio con retraso en zonas nuevas,media
+El filtro de fechas no muestra todos los resultados,media
+El mensaje sin datos podria ser mas amigable,baja
+El panel de stock permite confirmar salidas inexistentes,alta
+El sistema no guarda ningun cambio desde el despliegue,alta
+El portal abre aunque muestra iconos incompletos,media
+Ajustar el espaciado del resumen de matricula,baja
+Cambiar icono de previsualizar por uno mas claro,baja
+El sistema no permite crear ordenes y almacen esta detenido,alta
+Los clientes no pueden iniciar sesion desde ningun navegador,alta
+Cambiar la imagen principal de la tienda escolar,baja
+No carga el panel principal y afecta a toda la institución,alta
+El adjunto se sube bien aunque el porcentaje se congela,media
+Ajustar el texto de bienvenida para clientes nuevos,baja
+El modulo de stock demora al registrar conteos parciales,media
+El resumen de pagos tarda al seleccionar muchas fechas,media
+La aplicación se cierra al registrar pagos importantes,alta
+La vista previa de archivos tarda mas al mediodia,media
+El menu de matriculas necesita nombres mas claros,baja
+Las cuentas de soporte perdieron todos los tickets asignados,alta
+El sistema marca pedido como revisado despues de actualizar,media
+El dashboard de inventario tarda al abrir graficas,media
+El acceso de alumnos fue revocado despues de sincronizar cuentas,alta
+La base de datos quedo bloqueada por transacciones pendientes,alta
+La tienda virtual queda en blanco al abrir el carrito,alta
+El icono de reporte anual no coincide con otros,baja
+Todos los perfiles quedaron sin permisos despues del mantenimiento,alta
+El sistema tarda en guardar preferencias de dashboard,media
+El campo de busqueda debe decir buscar por DNI,baja
+El registro de ventas pierde productos al guardar comprobante,alta
+Deseo modificar el color de fondo del panel,baja
+Algunos usuarios ven menus antiguos durante unos minutos,media
+Cambiar el orden visual de columnas en usuarios,baja
+La imagen de producto se ve demasiado grande,baja
+El panel administrativo lanza error al abrir configuracion general,alta
+El portal de padres no permite pagar ni descargar constancias,alta
+Agregar logo pequeño en la constancia de matricula,baja
+La web devuelve pagina de error al confirmar pedidos,alta
+La base de consultas historicas responde con demora moderada,media
+Necesito modificar el color del menú,baja
+El correo de cambio de clave llega sin enlace una vez,media
+Usuarios reportan cierre automatico al procesar ventas,alta
+La portada del catalogo necesita otra foto,baja
+La intranet de profesores no guarda asistencia de ningun salon,alta
+Algunas fotos de productos quedan pendientes de optimizacion,media
+La accion confirmar pago ocupa demasiado espacio visual,baja
+La base de datos devuelve error de integridad en pedidos,alta
+El estado en revision deberia usar una frase corta,baja
+El mensaje vacio podria sonar mas cercano,baja
+Quitar una imagen decorativa del login,baja
+Reemplazar la miniatura por defecto de productos,baja
+La vista de productos no carga todas las miniaturas,media
+El servidor principal rechaza peticiones de todos los modulos,alta
+El texto de confirmacion queda pegado al icono,baja
+El sistema reintenta notificaciones sin avisar al operador,media
+El mensaje de error visual solo necesita mejor redaccion,baja
+Ajustar interlineado del resumen de usuario,baja
+El sistema de cupones deja compras gratis en produccion,alta
+Las alertas de bajo stock aparecen una hora tarde,media
+Cambiar el mensaje de correo enviado correctamente,baja
+Cambiar nombre de seccion historial academico,baja
+El buscador de clientes devuelve datos de otras personas,alta
+El panel administrativo entra en reinicio continuo,alta
+Agregar iniciales al avatar por defecto,baja
+Las alertas de vencimiento llegan despues de mediodia,media
+Ajustar alineacion del precio en el carrito,baja
+La pantalla principal muestra datos privados al cerrar sesion,alta
+El panel de cursos demora al cambiar de seccion,media
+El modulo de cursos demora al cargar materiales antiguos,media
+El servidor de archivos entrega documentos de otro cliente,alta
+Todos los usuarios reciben error al cargar su perfil,alta
+La busqueda de clientes funciona solo con DNI completo,media
+El reporte impreso necesita encabezado mas pequeño,baja
+No se pueden subir contratos y se freno la firma digital,alta
+El portal de padres abre lento durante inscripciones,media
+La caja web cobra tarjetas sin guardar la venta,alta
+El dashboard de ventas no actualiza en tiempo real,media
+Todos los operadores ven error critico al abrir atencion en linea,alta
+La pagina de inventario responde lento al buscar series,media
+La base de clientes queda saturada y rechaza operaciones,alta
+El proceso de sincronizacion dejo almacenes con saldos cruzados,alta
+La intranet escolar demora al segmentar avisos por seccion,media
+La base cae cada vez que se consulta historial de pagos,alta
+El correo de recuperacion necesita despedida,baja
+La aplicación muestra pantalla en blanco para todos los usuarios,alta
+Cambiar texto guia del campo observaciones,baja
+El mensaje de sesion cerrada debe ser mas corto,baja
+El portal de padres demora al abrir historial de pagos,media
+Ajustar el texto del enlace continuar compra,baja
+No se puede acceder a reportes críticos de la empresa,alta
+Algunas imagenes subidas desde iPhone se ven volteadas,media
+La palabra archivo aparece cortada en un boton,baja
+Algunos productos no aparecen si se busca por marca,media
+Agregar descripcion a la opcion descargar historial,baja
+El panel de atencion no marca leido de inmediato,media
+El acceso de docentes tarda al sincronizar horarios,media
+El servicio de comprobantes tributarios responde vacio en produccion,alta
+El modulo de reportes bloquea toda la aplicacion,alta
+Algunos cobros aparecen duplicados solo en la vista temporal,media
+El acceso a la intranet tarda al validar docentes externos,media
+Cambiar la descripcion del campo observaciones,baja
+El servicio de matriculas en linea esta fuera de servicio,alta
+No me carga nada y los reclamos no paran de llegar,alta
+El formulario de inscripcion muestra cupos tarde,media
+El reporte tarda mucho en generarse,media
+El panel de productos tarda cuando se editan variantes,media
+La cuenta admin principal quedo bloqueada sin reemplazo,alta
+El resumen de atencion no incluye los ultimos chats,media
+El dashboard principal queda en blanco para toda la empresa,alta
+Solicito actualizar mi foto de perfil,baja
+Corregir una tilde en informacion de pagos,baja
+A veces se demora la carga del dashboard,media
+La subida de imagenes falla cuando el nombre tiene tildes,media
+El texto de ayuda de pagos tiene un error menor,baja
+El sistema demora al cambiar entre módulos,media
+Agregar un icono pequeño para pagos pendientes,baja
+La pasarela de pagos devuelve rechazo en cada intento,alta
+El filtro de usuarios por sede falla con sedes nuevas,media
+Las cajas quedan sin conexion con facturacion electronica,alta
+Cambiar nombre de seccion reportes antiguos,baja
+El sistema de seguimiento muestra rutas de otros clientes,alta
+Algunos mensajes del chat llegan en desorden,media
+El envio de notas finales fallo y padres estan reclamando,alta
+Todos los usuarios fueron desconectados inesperadamente,alta
+El servidor de imagenes devuelve documentos de identidad mezclados,alta
+Agregar logo del comercio en plantilla de pedido,baja
+Ajustar el tamaño del icono de reportes,baja
+Hay un error de espaciado en la etiqueta baja,baja
+Toda la sucursal queda sin acceso al inventario,alta
+La recuperacion de cuentas envia enlaces rotos a todos,alta
+Ningun cliente puede completar compra en la web,alta
+Quitar borde grueso de tarjetas de reclamo,baja
+Se borraron registros de alumnos recien inscritos,alta
+La validacion de DNI tarda mas durante inscripciones,media
+Cambiar la palabra stock por existencias en el panel,baja
+El monitor de produccion reporta caida total del API,alta
+La tabla de stock tarda al ordenar por cantidad,media
+El modulo de caja se cierra al escanear cualquier producto,alta
+El buscador interno no encuentra palabras con errores leves,media
+El formulario de admision no muestra validacion enseguida,media
+El selector de sede no conserva la opcion elegida,media
+El sistema de caja permite cobrar dos veces el mismo pedido,alta
+Reemplazar icono de horario escolar,baja
+La descarga de boletas requiere repetir el clic,media
+La lista de compras se ordena distinto despues de refrescar,media
+El sistema no actualiza la foto hasta salir y entrar,media
+Cambiar el icono de clase virtual,baja
+No funciona el login y nadie puede entrar a la plataforma,alta
+La aplicacion se cierra al seleccionar cualquier producto,alta
+Alinear el precio unitario en ficha de producto,baja
+Cambiar orden de pestañas en detalle de pedido,baja
+Agregar logo institucional en encabezado de intranet,baja
+Mover politicas de privacidad al pie del portal,baja
+El panel de despacho no abre y los repartos estan retenidos,alta
+El catalogo movil carga miniaturas al hacer scroll,media
+El sistema cambio estados de pedidos a entregado sin despacho,alta
+El avatar por iniciales usa letras incorrectas,baja
+El sistema responde lento cuando varios exportan reportes,media
+Los pagos en cuotas se cobran completos dos veces,alta
+El formulario de devolucion tarda al consultar pedido,media
+El filtro de clientes activos tarda en aplicarse,media
+El correo de orden enviada tarda mas en fines de semana,media
+La plataforma escolar no acepta nuevas matriculas hoy,alta
+La importacion de productos omite mensajes de advertencia,media
+Matriculas paralizadas porque el formulario final no guarda,alta
+Reemplazar miniatura de categoria uniforme,baja
+Clientes llaman sin parar porque sus pagos salieron duplicados,alta
+Quiero cambiar la posición de un botón,baja
+Ajustar el ancho de la columna acciones,baja
+Algunas fotos de estudiantes quedan inclinadas al subirlas,media
+Agregar un subtitulo al panel de reportes,baja
+El modulo de atencion no carga contactos ni historial,alta
+El cierre de caja falla y no permite abrir el siguiente turno,alta
+El reporte de inventario tarda cuando incluye fotos,media
+Alinear el contador de notificaciones con el icono,baja
+La app de repartidores no sincroniza ningun pedido,alta
+El texto del aviso de mantenimiento se ve alarmante,baja
+El reporte de ventas por sede tarda al incluir devoluciones,media
+El informe de asistencia se genera con espera prolongada,media
+Cambiar icono de pago manual por otro mas simple,baja
+El reporte financiero demora al calcular impuestos,media
+El proceso de cobranza genero deuda falsa a toda una sede,alta
+La cola de ventas quedo detenida con cientos de pedidos,alta
+Cambiar el orden de secciones en perfil de cliente,baja
+Cambiar orden de pestañas en ficha de docente,baja
+Agregar una descripcion breve al campo de stock,baja
+El dashboard tecnico carga widgets incompletos por momentos,media
+Agregar descripcion al selector de almacen,baja
+El panel administrativo demora al volver desde facturas,media
+El titulo de cuentas administrativas es demasiado extenso,baja
+Varias imagenes de productos cargan borrosas al inicio,media
+La intranet no permite publicar comunicados oficiales,alta
+El reporte de caja se queda procesando y luego descarga,media
+Reemplazar una imagen genérica en ayuda,baja
+El icono de reportes podria ser menos oscuro,baja
+Modificar orden de campos en formulario de admision,baja
+Algunos botones responden después de varios segundos,media
+El sistema escolar no registra asistencia y hay cierre de jornada,alta
+El correo de recuperación tarda en llegar,media
+Los pedidos presenciales desaparecen antes de imprimirse en cocina,alta
+El banner principal necesita una imagen mas actual,baja
+El panel de caja borra detalle de productos al cobrar,alta
+El modulo de stock muestra diferencias hasta sincronizar,media
+El sistema envia comprobantes con importes cambiados,alta
+El listado de cajas abiertas aparece tarde en supervisor,media
+Agregar subtitulo breve a la vista de inventario,baja
+El servicio de imagenes devuelve documentos rotos para validacion,alta
+No se pueden procesar anulaciones y contabilidad quedo detenida,alta
+El modulo de matricula tarda en calcular descuento de hermanos,media
+Reubicar el enlace de privacidad en pie de pagina,baja
+Corregir una palabra cortada en la vista movil,baja
+El borde del buscador de tickets se ve grueso,baja
+El modulo de cobros muestra spinner al cambiar medio de pago,media
+Reemplazar icono de calendario escolar,baja
+El formulario de matricula se demora validando documentos,media
+El contador de productos vendidos queda atrasado en dashboard,media
+El modulo de notas finales se vacio tras publicar resultados,alta
+Agregar texto alternativo a una imagen del catalogo,baja
+La tienda virtual no procesa compras desde la mañana,alta
+Actualizar el nombre visible del modulo de inventario,baja
+Quiero cambiar el nombre visible de una opción del menú,baja
+El sistema repite una notificacion hasta marcarla leida,media
+El sistema muestra alerta de error aunque deja continuar,media
+Se perdieron registros de atencion creados esta mañana,alta

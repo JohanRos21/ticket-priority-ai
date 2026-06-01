@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Trained models and heavy ML artifacts
+models/
+*.keras
+*.h5
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.pkl
+
+# Generated dataset outputs
+data/tickets_dataset_expanded.csv
+
+# Reports and temporary outputs
+reports/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
